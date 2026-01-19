@@ -1,0 +1,38 @@
+.btn {
+    clip-path: polygon(10px 0%, 100% 0%, calc(100% - 10px) 100%, 0% 100%);
+    border-radius: 0;
+}
+#clearForm{
+    border-radius: 0 !important;
+}
+.btn-outline-primary {
+    clip-path: none;
+}
+.btn-outline-primary::after {
+    content: '';
+    position: absolute;
+    inset: 0;               
+    border: 1px solid currentColor;
+    transform: skewX(-15deg);
+    z-index: -1;
+    pointer-events: none; 
+}
+.btn-outline-primary {
+    position: relative;
+    display: inline-block;   
+    border: 0;
+    z-index: 1; 
+    margin-left: 1rem;
+}
+.btn-outline-primary:hover {
+  color: #fff;
+}
+
+.btn-outline-primary:hover::after {
+  background-color: #e35100;
+  border-color: #e35100;
+}
+button.btn.btn-outline-primary:hover {
+  background-color: #0000 !important;
+  border-color: #0000 !important;
+}

@@ -1,4 +1,5 @@
 <?php
+
 /**
  * The header for our theme
  *
@@ -15,7 +16,7 @@
 
 <head>
 	<script id="Cookiebot" src="https://consent.cookiebot.com/uc.js" data-cbid="78823ac5-f495-4e8d-835f-dc3a7c89fdb9" data-blockingmode="auto" type="text/javascript"></script>
-	<meta charset="<?php bloginfo( 'charset' ); ?>">
+	<meta charset="<?php bloginfo('charset'); ?>">
 	<meta name="viewport" content="width=device-width, initial-scale=1">
 	<link rel="profile" href="https://gmpg.org/xfn/11">
 	<link rel="preconnect" href="https://fonts.googleapis.com">
@@ -23,18 +24,30 @@
 	<link
 		href="https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&display=swap"
 		rel="stylesheet">
-	
+
 	<!-- Google Tag Manager -->
 
-	<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+	<script>
+		(function(w, d, s, l, i) {
+			w[l] = w[l] || [];
+			w[l].push({
+				'gtm.start':
 
-	new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+					new Date().getTime(),
+				event: 'gtm.js'
+			});
+			var f = d.getElementsByTagName(s)[0],
 
-	j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+				j = d.createElement(s),
+				dl = l != 'dataLayer' ? '&l=' + l : '';
+			j.async = true;
+			j.src =
 
-	'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+				'https://www.googletagmanager.com/gtm.js?id=' + i + dl;
+			f.parentNode.insertBefore(j, f);
 
-	})(window,document,'script','dataLayer','GTM-PRGJPLN8');</script>
+		})(window, document, 'script', 'dataLayer', 'GTM-PRGJPLN8');
+	</script>
 
 	<!-- End Google Tag Manager -->
 
@@ -46,10 +59,10 @@
 
 	<noscript><iframe src=https://www.googletagmanager.com/ns.html?id=GTM-PRGJPLN8
 
-	height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+			height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
 	<!-- End Google Tag Manager (noscript) -->
-	
+
 	<?php wp_body_open(); ?>
 	<div id="page" class="site">
 		<a class="skip-link screen-reader-text" href="#primary"><?php esc_html_e('Skip to content', 'network-rail'); ?></a>
@@ -97,13 +110,7 @@
 
 					<div style="width: 42px;">&nbsp;</div>
 
-
-
-
-				</div>
-			</nav>
-
-			<div class="main-navigation offcanvas offcanvas-start" data-bs-backdrop="static" tab-index="-1"
+					<div class="main-navigation offcanvas offcanvas-start" data-bs-backdrop="static" tab-index="-1"
 						id="navbarSupportedContent">
 
 						<?php
@@ -118,4 +125,7 @@
 						?>
 
 					</div>
+
+				</div>
+			</nav>
 		</header><!-- #masthead -->

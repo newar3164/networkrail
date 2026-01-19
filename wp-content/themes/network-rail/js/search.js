@@ -519,3 +519,19 @@ jQuery(function ($) {
     });
   });
 });
+
+// for mobile version
+document.addEventListener('shown.bs.offcanvas', function (event) {
+    const offcanvas = event.target
+
+    // Grab the backdrop relative to this offcanvas
+    const backdrop = offcanvas.parentNode.querySelector('.offcanvas-backdrop')
+
+    if (!backdrop) return
+
+    // Move the backdrop **after the nav**
+    const nav = document.querySelector('nav')
+    if (nav) {
+        nav.insertAdjacentElement('afterend', backdrop)
+    }
+})

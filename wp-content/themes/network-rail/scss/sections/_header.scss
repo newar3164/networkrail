@@ -76,12 +76,29 @@
     }
 
     .navbar-nav {
+      @include media-breakpoint-up(lg){
+        margin-left: auto;
+      }
+      
       li {
         margin-bottom: 0;
-        border-bottom: 2px solid rgb(218, 218, 218);
-        width: 100%;
-        padding-left: 1.5rem;
-        padding-right: 1.5rem;
+        // border-bottom: 2px solid rgb(218, 218, 218);
+        // width: 100%;
+
+        @include media-breakpoint-up(xl){
+          padding-left: 2rem;
+        }
+
+        @include media-breakpoint-up(lg){
+          padding-left: 1.5rem;
+        }
+
+        @include media-breakpoint-down(lg){
+          width: 100%;
+          padding-left: 1.5rem;
+          padding-right: 1.5rem;
+          border-bottom: 2px solid rgb(218, 218, 218);
+        }
 
         a {
           padding-top: 1rem;

@@ -46,3 +46,11 @@ wp-config.php
 indeed-feed.xml
 malcare-waf.php
 .idea/
+
+# node modules
+node_modules
+
+# Editor history files
+.history/
+.history/*
+*.history
