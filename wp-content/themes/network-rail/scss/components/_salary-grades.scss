@@ -1,0 +1,242 @@
+.grades-and-salary-new {
+  .salary-text p,
+  .salary-text ul {
+    margin-bottom: 2rem;
+
+    li {
+      margin-bottom: 1rem;
+    }
+  }
+
+  .grades-salary-block {
+    &:before {
+      content: "";
+      width: 0;
+      height: 0;
+      border-left: 20px solid transparent;
+      border-right: 20px solid transparent;
+      border-top: 20px solid #f5f5f5;
+      position: absolute;
+      top: 100%;
+      left: 50%;
+      transform: translateX(-50%);
+
+      @include media-breakpoint-down(md) {
+        border-top: 20px solid transparent;
+        border-bottom: 20px solid transparent;
+        border-right: 20px solid #f5f5f5;
+        border-left: none;
+        top: 50%;
+        left: -20px;
+        transform: translateY(-50%);
+      }
+    }
+  }
+
+  .mobile-timeline-vr {
+    position: absolute;
+    height: calc(100% - 84px);
+    top: 24px;
+
+    &::before,
+    &:after {
+      content: "";
+      position: absolute;
+      width: 2px;
+      height: 100%;
+      left: 4px;
+      background-color: $primary;
+    }
+
+    &:after {
+      margin-left: 0.25rem;
+    }
+  }
+
+  .timeline {
+    position: relative;
+    @include media-breakpoint-down(md) {
+      display: none;
+    }
+
+    div {
+      padding: 0;
+      height: 40px;
+    }
+
+    .col-2 {
+      display: block;
+      overflow: hidden;
+    }
+    .corner {
+      border: 2px solid $primary;
+      width: 100%;
+      position: relative;
+      border-radius: 15px;
+    }
+
+    .right-bottom {
+      left: 50%;
+      top: calc(50% - 2px);
+    }
+    .top-left {
+      left: -50%;
+      top: -50%;
+    }
+
+    .left-bottom {
+      left: -50%;
+      top: calc(50% - 2px);
+    }
+
+    .top-right {
+      left: 50%;
+      top: -50%;
+    }
+
+    hr {
+      border-top: 2px solid $primary;
+      margin: 0;
+      top: 17px;
+      position: relative;
+      opacity: 1;
+    }
+  }
+
+  .timeline-vr {
+    position: absolute;
+    right: 0;
+    top: -2rem;
+    height: calc(100% + 2rem);
+    width: 16.67%;
+    overflow: hidden;
+
+    @include media-breakpoint-down(xl) {
+      right: -1rem;
+    }
+
+    @include media-breakpoint-down(md) {
+      display: none;
+    }
+
+    .corner {
+      border: 2px solid $primary;
+      width: 100%;
+      position: relative;
+      border-radius: 30px;
+
+      & + .corner {
+        border-radius: 24px;
+      }
+    }
+
+    .top-left {
+      right: 20%;
+      top: 5px;
+      height: calc(100% - 20px);
+      position: absolute;
+
+      & + .top-left {
+        top: 10px;
+        height: calc(100% - 31px);
+        right: calc(20% + 0.48rem);
+        width: 100%;
+      }
+    }
+
+    .top-right {
+      left: 50%;
+      top: -50%;
+    }
+  }
+
+  .grades-salary-row {
+    > .row {
+      > .col-12 {
+        @include media-breakpoint-down(md) {
+          position: relative;
+          margin-bottom: 2rem;
+        }
+      }
+      &:nth-of-type(odd) {
+        .timeline-vr {
+          left: 0;
+          @include media-breakpoint-down(xl) {
+            le: -1rem;
+          }
+          .top-left {
+            left: 20%;
+            & + .top-left {
+              left: calc(20% + 0.48rem);
+            }
+          }
+        }
+      }
+
+      &:nth-of-type(even) {
+        justify-content: end;
+
+        .timeline {
+          justify-content: end;
+        }
+      }
+
+      &:last-child {
+        > .col-md-4 {
+          &:first-child {
+            & + .timeline {
+              .col-8 {
+                display: none;
+              }
+            }
+          }
+
+          &:nth-child(2) {
+            & + .timeline {
+              .col-8 {
+                max-width: 33.33%;
+              }
+            }
+          }
+        }
+      }
+    }
+
+    .timeline-dot {
+      display: block;
+      margin-top: 0px;
+      height: 30px;
+      position: relative;
+
+      @include media-breakpoint-down(md) {
+        left: -17px;
+        top: 50%;
+        transform: translateY(-50%);
+        height: auto;
+        position: absolute;
+      }
+
+      > span {
+        position: absolute;
+        left: 50%;
+        transform: translateX(-50%);
+        width: 40px;
+        height: 40px;
+        background-color: $primary;
+        border-radius: 50%;
+        top: calc(100% - 6px);
+
+        @include media-breakpoint-up(lg) {
+          width: 52px;
+          height: 52px;
+        }
+
+        @include media-breakpoint-down(md) {
+          left: 4px;
+          top: 50%;
+          transform: translateY(-50%);
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,185 @@
+html {
+  font-size: 14px;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.admin-bar {
+  .navbar.fixed-top {
+    top: 32px;
+
+    @media (max-width: 782px) {
+      top: 46px;
+    }
+  }
+}
+
+.container {
+  padding-left: 1rem;
+  padding-right: 1rem;
+
+  @include media-breakpoint-up(lg) {
+    max-width: 1024px;
+    padding-right: 4rem;
+    padding-left: 4rem;
+  }
+
+  @include media-breakpoint-up(xl) {
+    max-width: 1366px;
+    padding-right: 4rem;
+    padding-left: 4rem;
+  }
+
+  @include media-breakpoint-up(xxl) {
+    max-width: 1400px;
+    padding-right: 4rem;
+    padding-left: 4rem;
+  }
+
+  @include media-breakpoint-up(xxxl) {
+    max-width: 1600px;
+    padding-right: 6rem;
+    padding-left: 6rem;
+  }
+}
+
+.small-container {
+  max-width: 1050px;
+}
+
+.z-index-2 {
+  z-index: 2;
+}
+
+.btn-large {
+  font-size: 18px;
+  line-height: 1.15;
+  padding-top: 5px;
+  padding-bottom: 5px;
+
+  @include media-breakpoint-up(lg) {
+    font-size: 21px;
+  }
+
+  @include media-breakpoint-up(xl) {
+    min-width: 190px;
+  }
+}
+
+.btn {
+  &:hover {
+    background-color: $primary;
+    border-color: $primary;
+    color: $white;
+  }
+
+  &.btn-primary {
+    &:hover {
+      background-color: $secondary;
+      border-color: $secondary;
+    }
+  }
+}
+
+.btn-primary {
+  color: white;
+}
+
+.page-row {
+  > .col-lg-3 {
+    @include media-breakpoint-up(lg) {
+      width: 20.25%;
+      padding-right: 1.5rem !important;
+    }
+  }
+
+  > .col-lg-9 {
+    @include media-breakpoint-up(lg) {
+      width: 79.75%;
+    }
+  }
+}
+
+.single-scheme {
+  .page-row {
+    .col-lg-3 {
+      @include media-breakpoint-up(lg) {
+        width: 20.25%;
+        padding-right: 1.5rem !important;
+      }
+    }
+
+    .col-lg-9 {
+      @include media-breakpoint-up(lg) {
+        width: 79.75%;
+      }
+
+      @include media-breakpoint-up(xxl) {
+        width: 59%;
+      }
+    }
+  }
+}
+
+.cursor-pointer {
+  cursor: pointer;
+}
+
+.opacity-0 {
+  opacity: 0;
+  visibility: hidden;
+}
+
+a {
+  color: $secondary;
+}
+
+ol,
+ul,
+dl,
+p {
+  margin-bottom: 2rem;
+}
+ol,
+ul {
+  li {
+    margin-bottom: 1rem;
+  }
+}
+p:last-of-type {
+  margin-bottom: 0;
+}
+
+.text-primary {
+  a {
+    color: $primary !important;
+  }
+}
+
+.text-xl {
+  a {
+    @include media-breakpoint-up(lg) {
+      font-size: 1.25rem;
+    }
+  }
+}
+
+.text-lg, .text-xl {
+  ul,
+  li,
+  ol {
+    font-size: 1.25rem;
+    line-height: 1.75rem;
+  }
+}
+
+
+.flex-1 {
+  flex: 1;
+}
+
+@include media-breakpoint-up(lg) {
+  .flex-lg-1 {
+    flex: 1;
+  }
+}

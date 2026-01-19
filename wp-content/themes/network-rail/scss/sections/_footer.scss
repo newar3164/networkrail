@@ -1,0 +1,163 @@
+.footer-top {
+  .opensafe-logo {
+    svg {
+      width: 112px;
+      height: auto;
+
+      @include media-breakpoint-up(md) {
+        width: 224px;
+      }
+    }
+  }
+
+  .btn-link {
+    &:focus {
+      outline: none;
+      box-shadow: none;
+    }
+  }
+}
+
+.site-footer {
+  .navbar-nav {
+    li {
+      padding-right: 1rem;
+      line-height: 1.75rem;
+      margin-bottom: 0.5rem;
+      font-size: 1.125rem;
+
+      @include media-breakpoint-up(lg) {
+        line-height: 1rem;
+      }
+
+      > a {
+        color: $white;
+        text-decoration: none !important;
+        border-bottom: 1px solid;
+
+        @include media-breakpoint-up(md) {
+          display: inherit;
+          line-height: 1;
+        }
+
+        @include media-breakpoint-up(xl) {
+          line-height: 0.85;
+        }
+
+        &:hover {
+          color: $primary;
+        }
+      }
+
+      &:not(:first-child) {
+        @include media-breakpoint-up(md) {
+          border-left: 1px solid $white;
+          padding-left: 16px;
+        }
+      }
+    }
+  }
+
+  .navbar-nav2 {
+    li {
+      &:not(:first-child) {
+        @include media-breakpoint-up(sm) {
+          border-left: 1px solid rgb(147, 147, 147);
+        }
+      }
+
+      a {
+        color: rgb(147, 147, 147);
+      }
+    }
+  }
+
+  .social-links {
+    @include media-breakpoint-down(lg) {
+      margin-top: 2rem;
+    }
+    ul {
+      list-style: none;
+      padding-left: 0;
+      margin: 0;
+
+      li {
+        width: 2.5rem;
+        height: 2.5rem;
+        background-color: $gray-500;
+
+        &:hover {
+          background-color: rgba($primary, 1);
+        }
+
+        a {
+          color: $dark;
+          width: 35px;
+          height: 35px;
+          text-align: center;
+          line-height: 30px;
+
+          svg {
+            width: 26px;
+            height: 26px;
+          }
+        }
+      }
+    }
+  }
+
+  .footer-links {
+    @include media-breakpoint-down(lg) {
+      margin-top: -2.5rem;
+    }
+
+    padding-left: 0;
+    list-style: none;
+
+    li {
+      margin-bottom: 8px;
+
+      @include media-breakpoint-down(lg) {
+        margin-bottom: 5px;
+      }
+
+      a {
+        text-decoration: none;
+        color: $white;
+
+        &:hover {
+          color: rgba($primary, 1);
+        }
+      }
+    }
+  }
+}
+
+.backtotop {
+  right: 30px;
+  bottom: 30px;
+
+  > a {
+    background: $secondary;
+    width: 60px;
+    height: 60px;
+    line-height: 60px;
+    text-align: center;
+    border-radius: 50px;
+    display: block;
+
+    > svg {
+      font-size: 1.75rem;
+      fill: $white;
+    }
+  }
+}
+
+.footer-text {
+  a {
+    transition: 0.3s;
+    &:hover {
+      color: $primary !important;
+    }
+  }
+}

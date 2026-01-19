@@ -1,0 +1,52 @@
+.popup-cta {
+  .image-wrap {
+    > img {
+      min-height: 250px;
+      object-fit: cover;
+      max-height: 428px;
+    }
+  }
+  .cta-content {
+    position: absolute;
+    background: $primary;
+    padding: 2.5rem;
+    max-width: 660px;
+    left: 50px;
+    bottom: 0;
+    width: calc(100% - 100px);
+
+    @include media-breakpoint-down(sm) {
+      left: 30px;
+      width: calc(100% - 50px);
+      padding: 1rem;
+    }
+
+    h2 {
+      @include media-breakpoint-up(xl) {
+        font-size: 3.1rem;
+        line-height: 4rem;
+      }
+    }
+
+    p {
+      font-size: 1.5rem;
+
+      @include media-breakpoint-down(sm) {
+        font-size: 1.15rem;
+      }
+    }
+
+    h2 {
+      @include media-breakpoint-down(sm) {
+        font-size: 2rem;
+      }
+    }
+
+    svg {
+      @include media-breakpoint-down(lg) {
+        width: 2.5rem;
+        height: 2.5rem;
+      }
+    }
+  }
+}

@@ -1,0 +1,76 @@
+.page-title {
+  height: 12rem;
+
+  @include media-breakpoint-up(lg) {
+    height: 14rem;
+  }
+
+  @include media-breakpoint-up(xl) {
+    height: 16rem;
+  }
+
+  @include media-breakpoint-up(xxl) {
+    height: 18rem;
+  }
+}
+
+.breadcrumb {
+  border-bottom: 1px solid rgba(218, 218, 218, 1);
+
+  > .container {
+    @include media-breakpoint-up(md) {
+      padding-top: 1rem !important;
+      padding-bottom: 1rem !important;
+    }
+  }
+
+  ul {
+    list-style: none;
+    padding-left: 0;
+
+    li {
+      > span {
+        display: inherit;
+      }
+
+      a {
+        color: $black;
+      }
+    }
+  }
+}
+
+#breadcrumbs {
+  color: $black;
+
+  > span {
+    display: flex;
+    align-items: center;
+
+    > span {
+      display: inherit;
+
+      a {
+        color: $black;
+
+        &:hover {
+          color: $secondary;
+        }
+      }
+    }
+  }
+}
+
+.title-wrapper {
+  h3 {
+    @include media-breakpoint-up(lg) {
+      font-size: 1.5rem !important;
+    }
+  }
+
+  .h3 {
+    p {
+      line-height: 1.4;
+    }
+  }
+}

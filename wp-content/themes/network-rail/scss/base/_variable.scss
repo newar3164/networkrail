@@ -1,0 +1,139 @@
+//change variables
+$primary: #e35100;
+$secondary: #106aa3;
+$white: #ffffff;
+$dark: #222222;
+$gray: #f3f3f3;
+$lime: #f5f7ec;
+$yellow: #f9b000;
+$black: #000000;
+$blue: #1b1464;
+$pink: #c5117f;
+$purple: #9e449a;
+$cyan: #018dba;
+$green: #3da736;
+$orange: #d66724;
+$gray-600: #666666;
+$gray-500: #939393;
+$gray-400: #d9d9d9;
+$light-blue: #0098BD;
+
+$font-family-base: "Noto Sans", sans-serif;
+$title-font: "Noto Sans", sans-serif;
+
+$spacer: 1rem;
+$spacers: (
+  0: 0,
+  1: $spacer * 0.25,
+  2: $spacer * 0.5,
+  3: $spacer,
+  4: $spacer * 1.5,
+  5: $spacer * 3,
+  6: $spacer * 4,
+  7: $spacer * 5,
+  8: $spacer * 6,
+  9: $spacer * 7,
+  10: $spacer * 8,
+);
+
+/* Bootstrap Breakbpoints */
+$grid-breakpoints: (
+  xs: 0,
+  sm: 576px,
+  md: 768px,
+  lg: 992px,
+  xl: 1200px,
+  xxl: 1400px,
+  xxxl: 1600px,
+);
+
+.bg-lime {
+  background-color: $lime;
+}
+
+.bg-yellow {
+  background-color: $yellow !important;
+}
+
+.bg-blue {
+  background-color: $blue;
+}
+
+.bg-gray {
+  background-color: $gray;
+}
+
+.bg-gray-600 {
+  background-color: $gray-600;
+}
+
+.bg-gray-400 {
+  background-color: $gray-400;
+}
+
+.bg-cyan {
+  background-color: $cyan;
+}
+
+.bg-purple {
+  background-color: $purple;
+}
+
+.bg-green {
+  background-color: $green;
+}
+
+.bg-dark {
+  background-color: $dark;
+}
+
+.bg-light-blue {
+  background-color: $light-blue !important;
+}
+
+.text-purple {
+  color: $purple;
+}
+
+$z-index-values: 0 1 2 3 4 5;
+
+@each $z-index in $z-index-values {
+  .z-index-#{$z-index} {
+    z-index: $z-index;
+  }
+}
+
+/* overwrite variables */
+$body-color: $dark;
+$body-font-size: 1.125rem;
+$btn-border-radius: 5px;
+$btn-padding-y: 5px;
+$btn-padding-x: 17px;
+$btn-font-size: 1.25rem;
+$body-line-height: 1.15;
+$btn-font-weight: 700;
+$btn-border-width: 1px;
+$navbar-light-toggler-icon-bg: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'><path stroke='rgba(255, 255, 255)' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/></svg>");
+
+/* accordion */
+$accordion-bg: transparent;
+$accordion-color: $dark;
+$accordion-button-color: $dark;
+$accordion-button-active-bg: transparent;
+$accordion-button-active-color: $secondary;
+$accordion-button-focus-border-color: transparent;
+$accordion-button-focus-box-shadow: none;
+$accordion-border-color: $secondary;
+$accordion-body-padding-x: 0;
+$accordion-button-padding-x: 0;
+$accordion-button-padding-y: 0.5rem;
+
+/* form */
+$input-border-radius: 5px;
+$input-btn-padding-y: 0.75rem;
+$input-btn-padding-x: 1.5rem;
+$input-btn-font-size: 1.25rem;
+$input-border-color: $secondary;
+
+/* modal */
+$modal-content-border-radius: 5px;

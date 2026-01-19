@@ -1,0 +1,42 @@
+.search-form {
+  .form-control,
+  .btn {
+    border-radius: $input-border-radius !important;
+  }
+
+  .form-check {
+    padding-left: 0;
+    margin-bottom: 0rem;
+    min-height: auto;
+
+    .form-check-input {
+      width: 1.65em;
+      height: 1.65em;
+      margin-left: -1.65em;
+      &:not(:disabled) {
+        & + .form-check-label {
+          cursor: pointer;
+        }
+      }
+
+      &:focus {
+        + label {
+          color: $primary;
+        }
+      }
+    }
+
+    .form-check-label {
+      font-size: 1.25rem;
+      color: $dark;
+
+      &:hover &:focus {
+        color: $secondary;
+      }
+    }
+
+    .form-check-input:checked + .form-check-label {
+      color: $primary;
+    }
+  }
+}

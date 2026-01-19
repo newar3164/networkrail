@@ -1,0 +1,16 @@
+.faqs {
+  .accordion-button {
+    font-size: 1.15rem;
+    font-weight: bold;
+
+    @include media-breakpoint-up(lg) {
+      font-size: 1.25rem;
+    }
+  }
+
+  .accordion-body {
+    @include media-breakpoint-up(lg) {
+      font-size: 1.15rem;
+    }
+  }
+}

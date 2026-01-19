@@ -1,0 +1,48 @@
+# Wordpress - ignore core, configuration, examples, uploads and logs.
+# https://github.com/github/gitignore/blob/main/WordPress.gitignore
+
+# Core
+#
+# Note: if you want to stage/commit WP core files
+# you can delete this whole section/until Configuration.
+/wp-admin/
+/wp-content/*
+!/wp-content/themes/
+!/wp-content/themes/network-rail/
+!/wp-content/plugins/
+/wp-content/plugins/*
+!/wp-content/plugins/nwr-amberjack-feed/
+!/wp-content/plugins/xml-job-feed/
+!/wp-content/plugins/Postcode Import Plugin/
+/wp-content/index.php
+/wp-content/languages
+/wp-content/plugins/index.php
+/wp-content/themes/index.php
+/wp-includes/
+/index.php
+/license.txt
+/readme.html
+/wp-*.php
+/xmlrpc.php
+
+# Configuration
+wp-config.php
+
+# Example themes
+/wp-content/themes/twenty*/
+
+# Example plugin
+/wp-content/plugins/hello.php
+
+# Uploads
+/wp-content/uploads/
+
+# Log files
+*.log
+
+# htaccess
+/.htaccess
+.user.ini
+indeed-feed.xml
+malcare-waf.php
+.idea/

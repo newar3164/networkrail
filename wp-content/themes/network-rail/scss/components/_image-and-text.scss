@@ -1,0 +1,34 @@
+.text-and-image {
+  h3 {
+    margin-bottom: 1.5rem;
+
+    @include media-breakpoint-up(lg) {
+      font-size: 1.75rem !important;
+    }
+  }
+
+  p {
+    margin-bottom: 1.5rem;
+  }
+
+  .icon-wrap {
+    img {
+      max-width: 105px;
+    }
+  }
+
+  .col-lg-12 {
+    .icon-wrap {
+      img {
+        max-width: 116px;
+      }
+    }
+  }
+
+}
+
+#checkCommute {
+  &:hover {
+    color: $secondary;
+  }
+}
